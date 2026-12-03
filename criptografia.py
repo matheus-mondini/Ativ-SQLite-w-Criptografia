@@ -1,4 +1,6 @@
-# pip install cryptography
+# Código passado pelo professor para poder usar a biblioteca
+
+# Instalar --> pip install cryptography
 # Para criptografar dvemos tranfomar string em bytes
 #encode() -> converter string para byte
 #decode() -> converter byte para string
